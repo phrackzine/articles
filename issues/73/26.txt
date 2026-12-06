@@ -542,7 +542,7 @@ If the `tt_` field happens to have bit 6 set, Lua thinks that the value we
 just read is a collectable object, and will attempt to perform its
 bookkeeping for the garbage collector. This means that the address we just
 read from will be treated as a `GCObject`, and Lua will start attempting to
-access various fields as it performs the bookeeping operations. Given that
+access various fields as it performs the bookkeeping operations. Given that
 we're reading arbitrary memory, the address we just read from will almost
 certainly not hold a valid `GCObject`, so this access will result in a
 crash.
