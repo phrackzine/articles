@@ -105,7 +105,7 @@ code had to be split into multiple chunks.
 
 Eventually, dvorak/synnergy found a way to stop the "loop" and survive the
 crc32 check (aka "the minefield"). This was a major improvement as it
-allowed for longer and continous shell-code: A 64k nop sled to land in
+allowed for longer and continuous shell-code: A 64k nop sled to land in
 (more reliable), followed by a shell code that would drop straight into
 /bin/sh. 
 
